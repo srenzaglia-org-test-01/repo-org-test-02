@@ -1,2 +1,2 @@
-# repo-org-test-01
-Test repository 01
+# repo-org-test-02
+Test repository 02
